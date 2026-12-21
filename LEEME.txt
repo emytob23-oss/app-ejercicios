@@ -1,0 +1,27 @@
+APP DE EJERCICIOS - ORTOPÉDICOS Y SALUD (versión instalable)
+
+CÓMO SUBIRLA
+1. En el administrador de archivos de tu hosting (o por FTP), entra a la carpeta
+   donde está WordPress (normalmente public_html).
+2. Crea una carpeta llamada: ejercicios
+3. Sube dentro TODO el contenido de este ZIP (index.html, manifest.webmanifest,
+   sw.js, .htaccess y las carpetas icons y videos).
+   Ojo: .htaccess es un archivo oculto; activa "mostrar archivos ocultos" si no lo ves.
+4. Abre https://ortopedicos.co/ejercicios/ en el celular.
+
+CÓMO LA INSTALA LA GENTE
+- Android (Chrome): aparece el botón "Instalar" arriba en la app, o en el menú ⋮ > "Instalar app".
+- iPhone (Safari): botón "Instalar" > muestra cómo hacerlo: Compartir > "Agregar a inicio".
+Queda con su ícono en la pantalla de inicio, abre a pantalla completa y funciona sin internet.
+
+ANTES DE SUBIRLA
+- Número de WhatsApp: en index.html busca  const WA = '';  y pon el número
+  con el 57 adelante, sin + ni espacios. Ejemplo: const WA = '573001234567';
+
+VIDEOS (cuando los tengas de Google Flow)
+- Súbelos a la carpeta videos con nombres como cervical-1.mp4, lumbar-3.mp4, rodilla-5.mp4
+  (rutina-número del ejercicio).
+- En index.html, en  const VIDEOS = {};  agrégalos así:
+  const VIDEOS = {'cervical-1':'videos/cervical-1.mp4', 'lumbar-3':'videos/lumbar-3.mp4'};
+- En sw.js cambia  oys-ejercicios-v1  por  oys-ejercicios-v2  (y así cada vez que cambies algo),
+  para que los teléfonos que ya la instalaron reciban la actualización.
